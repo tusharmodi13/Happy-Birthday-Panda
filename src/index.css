@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-panda-green: #2D5A27;
+  --color-panda-white: #F5F5F5;
+  --color-panda-charcoal: #1A1A1A;
+  --color-panda-cream: #FDFAE8;
+
+  --font-sans: 'Nunito', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-panda-cream);
+    color: var(--color-panda-charcoal);
+  }
+}
